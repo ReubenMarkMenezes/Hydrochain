@@ -209,7 +209,7 @@ if CLASS_TARGET in df.columns:
     X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=test_size_val, stratify=y, random_state=42)
 
     model_bank = {
-        "LogisticRegression": LogisticRegression(max_iter=2000, multi_class="ovr", random_state=42),
+        "LogisticRegression": LogisticRegression(max_iter=2000, random_state=42),
         "DecisionTree": DecisionTreeClassifier(random_state=42),
         "RandomForest": RandomForestClassifier(n_estimators=300, random_state=42),
         "GradientBoosting": GradientBoostingClassifier(random_state=42),
